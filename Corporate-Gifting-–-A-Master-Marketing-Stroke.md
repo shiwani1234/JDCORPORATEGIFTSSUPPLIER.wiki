@@ -1,0 +1,11 @@
+> Experts are of the opinion that business can do well and flourish only when the existing clients and customers are happy and the company can steadily increase their base of current customers. Hence a company to sustain and be successful in the market must maintain their existing clients and also develop new ones for the future. In the course of doing so, the relationship of a company with their clients will matter to a great extent. In this perspective [corporate gifts](http://www.jd.com.sg/) plays a rather imperative role. 
+
+![Corporate GIfts](https://www.canva.com/folder/VF:ALL_DESIGNS)
+
+Retain existing Clients – This has been seen that clients always like to be taken care of and given importance. Every client likes to believe that their service providers give them their personal attention and is serving them a notch better than others. This special treatment plays an important role in keeping the clients satisfied and satisfied clients are important for a company’s success. This is a fact which is all the more true for the service industry.
+[Corporate gifts Singapore](https://www.youtube.com/)
+
+ Hence on special occasions like Dussehra, Diwali, Holi, New Year, etc when a company visits their clients in person with these branded corporate gifts, it helps to impress the clients better. This can give a company a much better business in the future.
+Attract More Clients – It is a known fact that visiting a new and probable client with these is one of the basic protocols that is followed by the marketing teams during their client calls. However, what is more, important here is that we must understand the other subtle role of these corporate gifts in attracting the attention of the probable customers that can bring a huge amount of business to any commercial brand. Hence the branded gift that you are giving must have the basics of your company like its logo, tag line telling about your services and other interesting facts. Try to make your corporate gifts as innovative and as sleek as possible. This is how you can attract the attention of future prospectus clients in a more effective manner.
+
+You can check the [corporate gift Singapore](http://www.jd.com.sg/) shops for such sophisticated and smart ideas at a really reasonable rate. 
